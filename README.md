@@ -1,6 +1,24 @@
-# ZIEGLER Campus Offline
+<p align="center">
+  <img src="assets/logo.png" alt="ZIEGLER Campus Offline" width="128" />
+</p>
 
-A single HTML file that opens a local workplace map for Albert Ziegler GmbH, Werk Giengen. No build step is in this repository.
+<h1 align="center">ZIEGLER Campus Offline</h1>
+
+<p align="center">A single HTML file that opens a local workplace map for Albert Ziegler GmbH, Werk Giengen. No build step is in this repository.</p>
+
+<p align="center">
+  <a href="#readme-en"><img alt="English" src="https://img.shields.io/badge/English-EN-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-de"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-DE-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-zh"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ZH-0F766E?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img alt="version" src="https://img.shields.io/badge/version-offline-0F172A?style=flat-square" />
+  <img alt="status" src="https://img.shields.io/badge/status-internal-B45309?style=flat-square" />
+</p>
+
+<a id="readme-en"></a>
 
 ## English
 
@@ -55,6 +73,8 @@ Do not commit or publish the file after it has been filled with real employee da
 - Sample people are already in the bundle. Review them before sharing the file.
 - No `LICENSE` file is present.
 
+<a id="readme-de"></a>
+
 ## Deutsch
 
 ### Überblick
@@ -107,6 +127,8 @@ Die Datei nicht committen oder veröffentlichen, nachdem echte Personaldaten ein
 - Blockiert der Browser den Speicher, weist die Seite auf eine Dateiverknüpfung oder eine Offline-Kopie hin. Beim Schließen des Tabs gibt es keinen Serverabgleich; die Datei ruft kein Backend auf.
 - Beispielpersonen stecken bereits im Bundle. Vor dem Weitergeben prüfen.
 - Eine `LICENSE`-Datei fehlt.
+
+<a id="readme-zh"></a>
 
 ## 中文
 
