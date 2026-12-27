@@ -4,7 +4,7 @@
 
 <h1 align="center">ZIEGLER Campus Offline</h1>
 
-<p align="center">A single HTML file that opens a local workplace map for Albert Ziegler GmbH, Werk Giengen. No build step is in this repository.</p>
+<p align="center">A single HTML file that opens a local workplace map for a sample industrial campus (demo). No build step is in this repository.</p>
 
 <p align="center">
   <a href="#readme-en"><img alt="English" src="https://img.shields.io/badge/English-EN-0F766E?style=for-the-badge" /></a>
